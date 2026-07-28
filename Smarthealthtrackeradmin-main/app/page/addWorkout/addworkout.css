@@ -1,0 +1,117 @@
+.exercise{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Page Container */
+.formpage {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Titles */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* Inputs & Textarea */
+.formpage input,
+.formpage textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 8px 0 16px 0;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: border 0.2s ease;
+}
+
+.formpage input:focus,
+.formpage textarea:focus {
+    border-color: #2563eb;
+}
+
+/* Labels */
+.formpage label {
+    font-weight: 500;
+    color: #374151;
+}
+
+/* Buttons */
+button {
+    padding: 10px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Exercise Section */
+.exercises {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+/* Exercise Card */
+.exercise {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.exercise h2 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #111827;
+}
+
+.exercise p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+/* Exercise Image */
+.exercise img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* Delete Button */
+.exercise button {
+    background-color: #ef4444;
+}
+
+.exercise button:hover {
+    background-color: #b91c1c;
+}
+
+/* Section Divider */
+.formpage > div {
+    margin-top: 20px;
+}
